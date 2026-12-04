@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T09:01+01:00",
+ "stand": "2026-12-04T09:17+01:00",
  "quelle": "AVAMET (CC BY-NC-ND 4.0)",
  "stationen": [
   {
@@ -7,15 +7,15 @@
    "kn": 1,
    "grad": 303,
    "richtung": "WNW",
-   "gemessen": "2026-12-04T08:55+01:00",
+   "gemessen": "2026-12-04T09:10+01:00",
    "veraltet": false
   },
   {
    "name": "Cullera Faro",
-   "kn": 3,
-   "grad": 250,
-   "richtung": "WSW",
-   "gemessen": "2026-12-04T08:50+01:00",
+   "kn": 4,
+   "grad": 269,
+   "richtung": "W",
+   "gemessen": "2026-12-04T09:00+01:00",
    "veraltet": false
   },
   {
@@ -23,7 +23,7 @@
    "kn": 0,
    "grad": 335,
    "richtung": "NNW",
-   "gemessen": "2026-12-04T08:55+01:00",
+   "gemessen": "2026-12-04T09:10+01:00",
    "veraltet": false
   }
  ]
