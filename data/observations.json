@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-15T08:09+01:00",
+ "stand": "2026-12-15T08:24+01:00",
  "quelle": "AVAMET (CC BY-NC-ND 4.0)",
  "stationen": [
   {
    "name": "Cullera Marenyet",
    "kn": 2,
-   "grad": 293,
-   "richtung": "WNW",
-   "gemessen": "2026-12-15T08:05+01:00",
+   "grad": 258,
+   "richtung": "WSW",
+   "gemessen": "2026-12-15T08:21+01:00",
    "veraltet": false
   },
   {
@@ -15,15 +15,15 @@
    "kn": 0,
    "grad": 256,
    "richtung": "WSW",
-   "gemessen": "2026-12-15T08:00+01:00",
+   "gemessen": "2026-12-15T08:20+01:00",
    "veraltet": false
   },
   {
    "name": "Cullera San Antonio",
-   "kn": 0,
-   "grad": 277,
-   "richtung": "W",
-   "gemessen": "2026-12-15T08:05+01:00",
+   "kn": 1,
+   "grad": 65,
+   "richtung": "ONO",
+   "gemessen": "2026-12-15T08:20+01:00",
    "veraltet": false
   }
  ]
