@@ -6614,3 +6614,10 @@ zeit,modell,wind_kn,boe_kn,grad
 2026-12-18T15:00,ukmo_global_deterministic_10km,7.6,11.5,245
 2026-12-18T15:00,meteofrance_arpege_europe,11.5,20.6,231
 2026-12-18T15:00,gfs_seamless,11.9,19.4,232
+2026-12-18T16:00,meteofrance_arome_france_hd,10.0,16.3,231
+2026-12-18T16:00,meteofrance_arome_france,9.8,17.3,235
+2026-12-18T16:00,ecmwf_ifs,11.0,20.2,229
+2026-12-18T16:00,icon_eu,6.7,13.4,240
+2026-12-18T16:00,ukmo_global_deterministic_10km,10.1,15.2,223
+2026-12-18T16:00,meteofrance_arpege_europe,9.1,18.9,236
+2026-12-18T16:00,gfs_seamless,15.0,21.4,241
