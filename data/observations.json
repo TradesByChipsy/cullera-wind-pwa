@@ -1,29 +1,29 @@
 {
- "stand": "2026-12-22T17:26+01:00",
+ "stand": "2026-12-22T17:41+01:00",
  "quelle": "AVAMET (CC BY-NC-ND 4.0)",
  "stationen": [
   {
    "name": "Cullera Marenyet",
-   "kn": 10,
-   "grad": 309,
-   "richtung": "NW",
-   "gemessen": "2026-12-22T17:20+01:00",
+   "kn": 14,
+   "grad": 284,
+   "richtung": "WNW",
+   "gemessen": "2026-12-22T17:36+01:00",
    "veraltet": false
   },
   {
    "name": "Cullera Faro",
-   "kn": 30,
-   "grad": 292,
+   "kn": 37,
+   "grad": 289,
    "richtung": "WNW",
-   "gemessen": "2026-12-22T17:10+01:00",
+   "gemessen": "2026-12-22T17:30+01:00",
    "veraltet": false
   },
   {
    "name": "Cullera San Antonio",
-   "kn": 9,
-   "grad": 342,
-   "richtung": "NNW",
-   "gemessen": "2026-12-22T17:15+01:00",
+   "kn": 6,
+   "grad": 5,
+   "richtung": "N",
+   "gemessen": "2026-12-22T17:31+01:00",
    "veraltet": false
   }
  ]
