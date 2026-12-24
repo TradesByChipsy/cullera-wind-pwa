@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-24T20:43+01:00",
+ "stand": "2026-12-24T20:58+01:00",
  "quelle": "AVAMET (CC BY-NC-ND 4.0)",
  "stationen": [
   {
    "name": "Cullera Marenyet",
-   "kn": 1,
-   "grad": 230,
-   "richtung": "SW",
-   "gemessen": "2026-12-24T20:41+01:00",
+   "kn": 2,
+   "grad": 249,
+   "richtung": "WSW",
+   "gemessen": "2026-12-24T20:55+01:00",
    "veraltet": false
   },
   {
@@ -15,7 +15,7 @@
    "kn": 0,
    "grad": 273,
    "richtung": "W",
-   "gemessen": "2026-12-24T20:30+01:00",
+   "gemessen": "2026-12-24T20:50+01:00",
    "veraltet": false
   },
   {
@@ -23,7 +23,7 @@
    "kn": 0,
    "grad": 196,
    "richtung": "SSW",
-   "gemessen": "2026-12-24T20:40+01:00",
+   "gemessen": "2026-12-24T20:55+01:00",
    "veraltet": false
   }
  ]
