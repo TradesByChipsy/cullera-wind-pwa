@@ -7041,3 +7041,10 @@ zeit,modell,wind_kn,boe_kn,grad
 2026-12-24T16:00,ukmo_global_deterministic_10km,4.5,7.0,212
 2026-12-24T16:00,meteofrance_arpege_europe,4.8,7.8,243
 2026-12-24T16:00,gfs_seamless,3.7,4.3,155
+2026-12-24T17:00,meteofrance_arome_france_hd,2.9,3.3,138
+2026-12-24T17:00,meteofrance_arome_france,1.4,5.2,188
+2026-12-24T17:00,ecmwf_ifs,2.1,4.9,177
+2026-12-24T17:00,icon_eu,2.1,4.1,229
+2026-12-24T17:00,ukmo_global_deterministic_10km,5.6,8.0,209
+2026-12-24T17:00,meteofrance_arpege_europe,6.4,8.9,235
+2026-12-24T17:00,gfs_seamless,5.1,6.4,157
