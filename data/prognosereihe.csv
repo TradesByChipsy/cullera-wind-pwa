@@ -7321,3 +7321,10 @@ zeit,modell,wind_kn,boe_kn,grad
 2026-12-28T16:00,ukmo_global_deterministic_10km,4.1,6.4,171
 2026-12-28T16:00,meteofrance_arpege_europe,6.1,11.1,228
 2026-12-28T16:00,gfs_seamless,2.3,3.7,149
+2026-12-28T17:00,meteofrance_arome_france_hd,4.5,6.6,137
+2026-12-28T17:00,meteofrance_arome_france,3.8,6.0,135
+2026-12-28T17:00,ecmwf_ifs,1.8,3.9,146
+2026-12-28T17:00,icon_eu,2.3,4.9,149
+2026-12-28T17:00,ukmo_global_deterministic_10km,6.0,8.7,157
+2026-12-28T17:00,meteofrance_arpege_europe,5.3,9.7,231
+2026-12-28T17:00,gfs_seamless,5.8,6.2,143
