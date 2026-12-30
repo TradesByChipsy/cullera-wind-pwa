@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-30T15:49+01:00",
+ "stand": "2026-12-30T16:04+01:00",
  "quelle": "AVAMET (CC BY-NC-ND 4.0)",
  "stationen": [
   {
@@ -13,17 +13,17 @@
   {
    "name": "Cullera Faro",
    "kn": 3,
-   "grad": 169,
-   "richtung": "S",
-   "gemessen": "2026-12-30T15:50+01:00",
+   "grad": 254,
+   "richtung": "WSW",
+   "gemessen": "2026-12-30T16:00+01:00",
    "veraltet": false
   },
   {
    "name": "Cullera San Antonio",
    "kn": 2,
-   "grad": 85,
-   "richtung": "O",
-   "gemessen": "2026-12-30T15:40+01:00",
+   "grad": 71,
+   "richtung": "ONO",
+   "gemessen": "2026-12-30T15:55+01:00",
    "veraltet": false
   }
  ]
