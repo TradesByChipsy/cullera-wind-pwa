@@ -7587,3 +7587,10 @@ zeit,modell,wind_kn,boe_kn,grad
 2027-01-02T12:00,ukmo_global_deterministic_10km,19.2,29.9,261
 2027-01-02T12:00,meteofrance_arpege_europe,23.6,41.8,261
 2027-01-02T12:00,gfs_seamless,23.8,38.1,265
+2027-01-02T13:00,meteofrance_arome_france_hd,22.3,35.0,280
+2027-01-02T13:00,meteofrance_arome_france,21.3,34.6,279
+2027-01-02T13:00,ecmwf_ifs,18.3,38.5,247
+2027-01-02T13:00,icon_eu,18.9,39.8,271
+2027-01-02T13:00,ukmo_global_deterministic_10km,18.7,29.7,263
+2027-01-02T13:00,meteofrance_arpege_europe,23.6,37.7,274
+2027-01-02T13:00,gfs_seamless,21.8,30.5,269
